@@ -1,6 +1,7 @@
 ### Organização
 
 > [Organização de trabalho](Organização-de-trabalho)
+> [Issues](https://github.com/RadarParlamentar-MES2017-1/radar/wiki/Issues)
 
 ### Velocity
 
