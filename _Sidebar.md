@@ -1,6 +1,6 @@
 ### Organização
 
-> [Organização de trabalho](Organização de trabalho)
+> [Organização de trabalho](Organização-de-trabalho)
 
 ### Velocity
 
