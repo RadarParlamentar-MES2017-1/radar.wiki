@@ -8,5 +8,8 @@
 2. Atualizar versão para Python3, módulo radar_parlamentar
 3. Atualizar versão para Python3, módulo exportadores
 4. Atualizar versão para Python3, módulo radar
-5. Atualizar versão para Python3, módulo mode
+5. Atualizar versão para Python3, módulo modelagem
 6. Atualizar versão para Python3, módulo importadores
+7. Atualizar versão para Python 3, módulo analises
+8. Atualizar versão para Python3, módulo testes_integração
+9. Atualizar versão para Python3, módulo util_test
