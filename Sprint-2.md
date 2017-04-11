@@ -29,8 +29,8 @@ Par: Pedro e Matheus -> c, d
 Par: Jessica e Luis -> e, f, g, h
 
 ## 4. Revisão
-a, b -> Jessica e Luis
+a, b -> Pedro e Matheus
 
-c, d -> Pedro e Matheus
+c, d -> Jessica e Luis
 
 e, f, g, h -> Priscila e Ebenezer
