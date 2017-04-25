@@ -17,3 +17,4 @@
 8. Atualizar versão para Python3, módulo util_test (**DONE** - Sprint 2 [#7](https://github.com/RadarParlamentar-MES2017-1/radar/issues/7))
 9. Configurar Integração Contínua (**DOING** - Sprint 3 [#17](https://github.com/RadarParlamentar-MES2017-1/radar/issues/17))
 10. Migrar django (**TO DO** - Sprint 3 [#18](https://github.com/RadarParlamentar-MES2017-1/radar/issues/18))
+11. Executar todo o projeto com python3 (**TO DO** - Sprint 3 [#19](https://github.com/RadarParlamentar-MES2017-1/radar/issues/19))
