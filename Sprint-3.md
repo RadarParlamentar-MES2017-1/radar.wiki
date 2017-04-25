@@ -3,7 +3,7 @@
 * Término - 09/05/2017
 
 ## 2. Issues
-Como pendência da sprint 2, os módulos **plenaria e analise** serão feitos novamente nessa sprint. O módulo plenária foi encerrado no primeiro dia da sprint, portanto permaneceu o mesmo par. Mas todos os outros módulos serão com pares diferentes.
+Como pendência da sprint 2, os módulos **plenaria e analise** serão feitos novamente nessa sprint. O módulo plenária foi encerrado no primeiro dia da sprint, portanto permaneceu o mesmo par. Mas todos os outros módulos serão com pares diferentes. Anteriormente, os módulos migrados estavam subindo para a branch _migration_python3_ que seria subida para o repositório original quando todo o projeto fosse migrado. Porém para facilitar a verificação por meio da equipe do radar, durante o planejamento da sprint a equipe decidiu enviar pull request menores (cada módulo) para uma branch de migração no repositório original do radar.
 
 * plenaria_test ([#1](https://github.com/RadarParlamentar-MES2017-1/radar/issues/1)) e plenaria_migration ([#4](https://github.com/RadarParlamentar-MES2017-1/radar/issues/4))
 
