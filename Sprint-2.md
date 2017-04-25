@@ -5,32 +5,32 @@
 ## 2. Issues
 Como pendência da sprint 1, os módulos exportadores e plenaria serão feitos novamente nessa sprint.
 
-a) plenaria_test [#1](https://github.com/RadarParlamentar-MES2017-1/radar/issues/1)
+* plenaria_test ([#1](https://github.com/RadarParlamentar-MES2017-1/radar/issues/1)) e plenaria_migration ([#4](https://github.com/RadarParlamentar-MES2017-1/radar/issues/4))
 
-b) plenaria_migration [#4](https://github.com/RadarParlamentar-MES2017-1/radar/issues/4)
+  * Par responsável: Priscila e Ebenezer
 
-c) exportadores_test [#3](https://github.com/RadarParlamentar-MES2017-1/radar/issues/3)
+  * Par revisão: Jessica e Luis
 
-d) exportadores_migration [#5](https://github.com/RadarParlamentar-MES2017-1/radar/issues/5)
+* exportadores_test ([#3](https://github.com/RadarParlamentar-MES2017-1/radar/issues/3)) e exportadores_migration ([#5](https://github.com/RadarParlamentar-MES2017-1/radar/issues/5))
 
-e) util_test_migration [#7](https://github.com/RadarParlamentar-MES2017-1/radar/issues/7)
+  * Par responsável: Pedro e Matheus Godinho
 
-f) teste_integracao_migration [#8](https://github.com/RadarParlamentar-MES2017-1/radar/issues/8)
+  * Par revisão: Jessica e Luis
 
-g) analise_test [#9](https://github.com/RadarParlamentar-MES2017-1/radar/issues/9)
+* util_test_migration ([#7](https://github.com/RadarParlamentar-MES2017-1/radar/issues/7))
 
-h) analise_migration [#10](https://github.com/RadarParlamentar-MES2017-1/radar/issues/10)
+  * Par responsável: Jessica e Luis
 
-## 3. Responsabilidades
-Par: Pricilla e Ebenezer -> a, b
+  * Par revisão: Priscila e Ebenezer
 
-Par: Pedro e Matheus -> c, d
+* teste_integracao_migration ([#8](https://github.com/RadarParlamentar-MES2017-1/radar/issues/8))
 
-Par: Jessica e Luis -> e, f, g, h
+  * Par responsável: Jessica e Luis
 
-## 4. Revisão
-a, b -> Pedro e Matheus
+  * Par revisão: Priscila e Ebenezer
 
-c, d -> Jessica e Luis
+* analise_test ([#9](https://github.com/RadarParlamentar-MES2017-1/radar/issues/9)) e analise_migration ([#10](https://github.com/RadarParlamentar-MES2017-1/radar/issues/10))
 
-e, f, g, h -> Priscila e Ebenezer
+  * Par responsável: Jessica e Luis
+
+  * Par revisão: Priscila e Ebenezer
