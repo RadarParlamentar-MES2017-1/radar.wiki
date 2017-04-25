@@ -36,3 +36,7 @@ Como pendência da sprint 2, os módulos **plenaria e analise** serão feitos no
 * migrar django ([#18](https://github.com/RadarParlamentar-MES2017-1/radar/issues/18))
 
   * Par responsável:
+
+* executar todo o projeto com python3 ([#19](https://github.com/RadarParlamentar-MES2017-1/radar/issues/19))
+
+  * Par responsável:
