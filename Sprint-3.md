@@ -5,36 +5,34 @@
 ## 2. Issues
 Como pendência da sprint 2, os módulos **plenaria e analise** serão feitos novamente nessa sprint.
 
-a) plenaria_test [#1](https://github.com/RadarParlamentar-MES2017-1/radar/issues/1)
+* plenaria_test ([#1](https://github.com/RadarParlamentar-MES2017-1/radar/issues/1)) e plenaria_migration ([#4](https://github.com/RadarParlamentar-MES2017-1/radar/issues/4))
 
-b) plenaria_migration [#4](https://github.com/RadarParlamentar-MES2017-1/radar/issues/4)
+  * Par responsável: Priscila e Ebenezer
 
-c) analise_test [#9](https://github.com/RadarParlamentar-MES2017-1/radar/issues/9)
+  * Par revisão: Jessica e Luis
 
-d) analise_migration [#10](https://github.com/RadarParlamentar-MES2017-1/radar/issues/10)
+* analise_test ([#9](https://github.com/RadarParlamentar-MES2017-1/radar/issues/9)) e analise_migration ([#10](https://github.com/RadarParlamentar-MES2017-1/radar/issues/10))
 
-e) importadores_test [#13](https://github.com/RadarParlamentar-MES2017-1/radar/issues/13)
+  * Par responsável: Luis e Ebenezer
 
-f) importadores_migration [#14](https://github.com/RadarParlamentar-MES2017-1/radar/issues/14)
+  * Par revisão: Priscila e Matheus Godinho
 
-g) modelagem_test [#16](https://github.com/RadarParlamentar-MES2017-1/radar/issues/16)
+* importadores_test ([#13](https://github.com/RadarParlamentar-MES2017-1/radar/issues/13)) e importadores_migration ([#14](https://github.com/RadarParlamentar-MES2017-1/radar/issues/14))
 
-h) modelagem_migration [#15](https://github.com/RadarParlamentar-MES2017-1/radar/issues/15)
+  * Par responsável: Jessica e Pedro
 
-i) configurar integração contínua [#17](https://github.com/RadarParlamentar-MES2017-1/radar/issues/17)
+  * Par revisão: Luis e Ebenezer
 
-j) migrar django [#18](https://github.com/RadarParlamentar-MES2017-1/radar/issues/18)
+* modelagem_test ([#16](https://github.com/RadarParlamentar-MES2017-1/radar/issues/16)) e modelagem_migration ([#15](https://github.com/RadarParlamentar-MES2017-1/radar/issues/15))
 
-## 3. Responsabilidades
-Par: Pricilla e Ebenezer -> a, b, g, h
+  * Par responsável: Priscila e Matheus Godinho
 
-Par: Pedro e Matheus -> e, f, i
+  * Par revisão: Jessica e Pedro
 
-Par: Jessica e Luis -> c, d
+* configurar integração contínua ([#17](https://github.com/RadarParlamentar-MES2017-1/radar/issues/17))
 
-## 4. Revisão
-a, b, g, h -> Pedro e Matheus
+  * Par responsável: Pedro e Godinho
 
-e, f -> Jessica e Luis
+* migrar django ([#18](https://github.com/RadarParlamentar-MES2017-1/radar/issues/18))
 
-c, d -> Priscila e Ebenezer
+  * Par responsável:
