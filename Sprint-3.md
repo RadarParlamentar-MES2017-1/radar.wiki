@@ -17,7 +17,7 @@ e) importadores_test [#13](https://github.com/RadarParlamentar-MES2017-1/radar/i
 
 f) importadores_migration [#14](https://github.com/RadarParlamentar-MES2017-1/radar/issues/14)
 
-g) modelagem_test [#16] (https://github.com/RadarParlamentar-MES2017-1/radar/issues/16)
+g) modelagem_test [#16](https://github.com/RadarParlamentar-MES2017-1/radar/issues/16)
 
 h) modelagem_migration [#15](https://github.com/RadarParlamentar-MES2017-1/radar/issues/15)
 
