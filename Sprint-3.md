@@ -3,7 +3,7 @@
 * Término - 09/05/2017
 
 ## 2. Issues
-Como pendência da sprint 2, os módulos **plenaria e analise** serão feitos novamente nessa sprint.
+Como pendência da sprint 2, os módulos **plenaria e analise** serão feitos novamente nessa sprint. O módulo plenária foi encerrado no primeiro dia da sprint, portanto permaneceu o mesmo par. Mas todos os outros módulos serão com pares diferentes.
 
 * plenaria_test ([#1](https://github.com/RadarParlamentar-MES2017-1/radar/issues/1)) e plenaria_migration ([#4](https://github.com/RadarParlamentar-MES2017-1/radar/issues/4))
 
