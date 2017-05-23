@@ -1,13 +1,18 @@
+Todos os módulos precisam seguir os seguintes passos:
+
+     a) Atualizar testes
+
+     b) Executar testes
+
+     c) Migrar para python3
+
+     d) Executar testes
+
+     e) Revisão por outro par
+
+     f) Abrir Pull Request
+
 1. Atualizar versão para Python3, módulo plenaria (**DONE** - Sprint 3) [#4](https://github.com/RadarParlamentar-MES2017-1/radar/issues/4)
-
-     1.1. Atualizar testes
-
-     1.2. Atualizar código
-
-     1.3. Executar testes
-
-     1.4. Revisão por outro par
-
 2. Atualizar versão para Python3, módulo radar_parlamentar (**DONE** - Sprint 1 [#6](https://github.com/RadarParlamentar-MES2017-1/radar/issues/6))
 3. Atualizar versão para Python3, módulo exportadores (**DONE** - Sprint 2 [#5](https://github.com/RadarParlamentar-MES2017-1/radar/issues/5))
 4. Atualizar versão para Python3, módulo modelagem (**DONE** - Sprint 4 [#15](https://github.com/RadarParlamentar-MES2017-1/radar/issues/15))
