@@ -13,7 +13,7 @@ Como pendência da sprint 3 o módulo **analise** terá seus testes revisados e 
 
   * Responsáveis pela revisão: Jessica e Luis
 
-* importatodes_migration ([#14](https://github.com/RadarParlamentar-MES2017-1/radar/issues/9)) 
+* importatodes_migration ([#14](https://github.com/RadarParlamentar-MES2017-1/radar/issues/14)) 
   
   * Responsável: Jessica
 
