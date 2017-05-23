@@ -37,8 +37,10 @@ Como pendência da sprint 3 o módulo **analise** terá seus testes revisados e 
   * Par responsável: Pedro
 * migrar django ([#18](https://github.com/RadarParlamentar-MES2017-1/radar/issues/18))
 
-  * Responsável:
+  * Responsável: Time
 
 * executar todo o projeto com python3 ([#19](https://github.com/RadarParlamentar-MES2017-1/radar/issues/19))
 
-  * Responsável:
+  * Responsável: Time
+
+**OBS: A migração do módulo importadores não funcionou em razão da versão de do celery, não ser compatível com a versão do python e do django. Portanto não foi possível executar todo o projeto em python 3. E o coach (David) orientou a mudar a versão do python para a 3.3, pois é compatível com a versão do django 1.4 e com a versão do celery 3.1. Foi dada a sugestão de mudar a versão do python com o "pyenv", porém também não conseguimos rodar o projeto com a versão 3.3 do python.
