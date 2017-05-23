@@ -32,9 +32,6 @@ Como pendência da sprint 3 o módulo **analise** terá seus testes revisados e 
 
   * Responsável pela revisão: Pedro
 
-* configurar integração contínua ([#17](https://github.com/RadarParlamentar-MES2017-1/radar/issues/17))
-
-  * Par responsável: Pedro
 * migrar django ([#18](https://github.com/RadarParlamentar-MES2017-1/radar/issues/18))
 
   * Responsável: Time
